@@ -1,0 +1,27 @@
+header{
+    background-color:red;
+}
+header ul{
+    list-style: none;
+    display:flex ;
+    justify-content: space-evenly;
+    padding: 20px 0px;
+}
+footer{
+    background-color: rgb(81, 81, 103);
+    height: 200px;
+}
+.main{
+    max-width: 1200px;
+    /* border: 2px solid red; */
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+.box{
+    width: 48%;
+    margin: 1%;
+}
+.box img{
+    width: 100%;
+}

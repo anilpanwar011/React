@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+
+.mytag{
+    font-family: "Edu NSW ACT Cursive", cursive;
+}
+.main{
+    max-width: 930px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;  
+}
+.box{
+    margin: 15px;
+}
